@@ -1,4 +1,4 @@
-## Project 3: Natural Language Processing (NLP) - US Airline Sentiment
+## Natural Language Processing (NLP) - US Airline Sentiment
 
 ### Objective
 The goal of this project was to build and evaluate a model that can perform sentiment analysis on real-world text data. Using a Kaggle dataset of US airline tweets, the model is trained to classify each tweet's sentiment as **positive**, **negative**, or **neutral**.
